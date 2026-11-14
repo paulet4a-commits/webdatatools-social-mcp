@@ -3,7 +3,7 @@
     "name": "youtube_shorts_scraper",
     "actor": "webdatatools~youtube-shorts-scraper",
     "title": "YouTube Shorts Scraper",
-    "description": "YouTube Shorts Scraper collects Shorts from channels, #hashtag feeds and Shorts search: video ID, URL, title, view count, channel name and @handle, thumbnail, and with details the exact publish date, description and hashtags. No API key or quota. Billed to your own Apify account: ~$0.003 per short (Apify free-plan price, lower on paid plans).",
+    "description": "YouTube Shorts Scraper collects Shorts from channels, #hashtag feeds and Shorts search: video ID, URL, title, view count, channel name and @handle, thumbnail, and with details the exact publish date, description and hashtags. No API key or quota. Billed to your own Apify account: ~$0.002 per short (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -73,7 +73,7 @@
       "searchQueries"
     ],
     "urlSourceFields": [],
-    "price": "$0.003 / short"
+    "price": "$0.002 / short"
   },
   {
     "name": "pinterest_pins_scraper",
@@ -354,7 +354,7 @@
     "name": "youtube_channel_videos",
     "actor": "webdatatools~youtube-channel-videos",
     "title": "YouTube Channel Latest Videos (RSS, no API key)",
-    "description": "YouTube channel latest videos scraper: give it a channel ID, @handle or channel URL and get the newest uploads with title, URL, views, likes, description and thumbnail — one row per video, no API key. Billed to your own Apify account: ~$0.001 per result (Apify free-plan price, lower on paid plans).",
+    "description": "YouTube channel latest videos scraper: give it a channel ID, @handle or channel URL and get the newest uploads with title, URL, views, likes, description and thumbnail — one row per video, no API key. Billed to your own Apify account: ~$0.0005 per result (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -383,7 +383,7 @@
       "channels"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / result"
+    "price": "$0.0005 / result"
   },
   {
     "name": "youtube_channel_scraper",
@@ -534,7 +534,7 @@
     "name": "youtube_video_details",
     "actor": "webdatatools~youtube-video-details",
     "title": "YouTube Video Details Scraper (views, likes, description, tags)",
-    "description": "YouTube Video Details Scraper returns views, likes, description, tags, category, channel and comment count for any YouTube video URL or ID — no YouTube Data API key or quota needed. Billed to your own Apify account: ~$0.001 per video (Apify free-plan price, lower on paid plans).",
+    "description": "YouTube Video Details Scraper returns views, likes, description, tags, category, channel and comment count for any YouTube video URL or ID — no YouTube Data API key or quota needed. Billed to your own Apify account: ~$0.00095 per video (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -566,7 +566,7 @@
       "videos"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / video"
+    "price": "$0.00095 / video"
   },
   {
     "name": "podcast_lookup",
@@ -718,7 +718,7 @@
     "name": "x_tweet_scraper",
     "actor": "webdatatools~x-tweet-scraper",
     "title": "X Tweet Scraper (Twitter Posts by URL, No Login)",
-    "description": "Get full details of X (Twitter) posts from their URLs or ids: text, date, likes, replies, author, verification, hashtags, mentions, links, photos, videos (MP4), link cards, quotes and replies. No login, cookies or API key. Billed to your own Apify account: ~$0.0005 per tweet (Apify free-plan price, lower on paid plans).",
+    "description": "Get full details of X (Twitter) posts from their URLs or ids: text, date, likes, replies, author, verification, hashtags, mentions, links, photos, videos (MP4), link cards, quotes and replies. No login, cookies or API key. Billed to your own Apify account: ~$0.0004 per tweet (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -745,7 +745,7 @@
       "tweets"
     ],
     "urlSourceFields": [],
-    "price": "$0.0005 / tweet"
+    "price": "$0.0004 / tweet"
   },
   {
     "name": "tiktok_profile_scraper",
@@ -887,7 +887,7 @@
     "name": "google_play_reviews_scraper",
     "actor": "webdatatools~google-play-reviews-scraper",
     "title": "Google Play Reviews Scraper",
-    "description": "Extract reviews, ratings, replies, and app versions from Google Play Store apps by package ID or URL. Billed to your own Apify account: ~$0.0002 per review (Apify free-plan price, lower on paid plans).",
+    "description": "Extract reviews, ratings, replies, and app versions from Google Play Store apps by package ID or URL. Billed to your own Apify account: ~$0.0001 per review (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -956,7 +956,7 @@
       "ratings"
     ],
     "urlSourceFields": [],
-    "price": "$0.0002 / review"
+    "price": "$0.0001 / review"
   },
   {
     "name": "app_store_reviews_scraper",
@@ -1777,7 +1777,7 @@
     "name": "tiktok_video_scraper",
     "actor": "webdatatools~tiktok-video-scraper",
     "title": "TikTok Video Scraper (Views, Likes, Caption, Music)",
-    "description": "Get public TikTok video details in bulk: views, likes, comments, shares and saves, caption, hashtags, music, duration, cover image, author and posting country. No login. Video files are not downloaded. Billed to your own Apify account: ~$0.002 per video (Apify free-plan price, lower on paid plans).",
+    "description": "Get public TikTok video details in bulk: views, likes, comments, shares and saves, caption, hashtags, music, duration, cover image, author and posting country. No login. Video files are not downloaded. Billed to your own Apify account: ~$0.00025 per video (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1799,7 +1799,7 @@
       "videos"
     ],
     "urlSourceFields": [],
-    "price": "$0.002 / video"
+    "price": "$0.00025 / video"
   },
   {
     "name": "reddit_scraper",
