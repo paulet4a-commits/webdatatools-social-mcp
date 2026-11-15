@@ -178,7 +178,7 @@
     },
     {
       "name": "youtube_transcript_scraper",
-      "description": "1 result = the full transcript of 1 video, $0.004/video (FREE). YouTube captions with timestamped segments, publish date, view count and a completeness check. Multiple languages and auto-generated captions. Billed to your own Apify account: ~$0.004 per video (Apify free-plan price, lower on paid plans).",
+      "description": "1 result = the full transcript of 1 video, $0.004/video (FREE). YouTube captions with timestamped segments, publish date, view count and a completeness check. Multiple languages and auto-generated captions. Billed to your own Apify account: ~$0.0025 per video (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -332,7 +332,7 @@
     },
     {
       "name": "youtube_comments_scraper",
-      "description": "Comments Scraper extracts comments, replies, likes and author details from any YouTube video URL or ID — no YouTube Data API key or quota needed. Billed to your own Apify account: ~$0.0005 per result (Apify free-plan price, lower on paid plans).",
+      "description": "Comments Scraper extracts comments, replies, likes and author details from any YouTube video URL or ID — no YouTube Data API key or quota needed. Billed to your own Apify account: ~$0.00019 per result (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -407,7 +407,7 @@
     },
     {
       "name": "youtube_channel_scraper",
-      "description": "Export a public YouTube channel's videos, Shorts or livestreams: titles, views, duration, publish time and thumbnails. Use handles, channel IDs or URLs; limit results for a small first run, then schedule repeat exports. No YouTube Data API key required. Billed to your own Apify account: ~$0.0005 per video (Apify free-plan price, lower on paid plans).",
+      "description": "Export a public YouTube channel's videos, Shorts or livestreams: titles, views, duration, publish time and thumbnails. Use handles, channel IDs or URLs; limit results for a small first run, then schedule repeat exports. No YouTube Data API key required. Billed to your own Apify account: ~$0.00019 per video (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -701,7 +701,7 @@
     },
     {
       "name": "x_tweet_scraper",
-      "description": "Get full details of X (Twitter) posts from their URLs or ids: text, date, likes, replies, author, verification, hashtags, mentions, links, photos, videos (MP4), link cards, quotes and replies. No login, cookies or API key. Billed to your own Apify account: ~$0.0004 per tweet (Apify free-plan price, lower on paid plans).",
+      "description": "Get full details of X (Twitter) posts from their URLs or ids: text, date, likes, replies, author, verification, hashtags, mentions, links, photos, videos (MP4), link cards, quotes and replies. No login, cookies or API key. Billed to your own Apify account: ~$0.00012 per tweet (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -727,7 +727,7 @@
     },
     {
       "name": "tiktok_profile_scraper",
-      "description": "Get public TikTok profile data in bulk: exact follower, following, like and video counts, bio and bio link, verified, private and business flags, avatar and join date. Add video URLs for views, likes, comments, shares, saves, hashtags and music. No login. Billed to your own Apify account: ~$0.001 per profile (Apify free-plan price, lower on paid plans).",
+      "description": "Get public TikTok profile data in bulk: exact follower, following, like and video counts, bio and bio link, verified, private and business flags, avatar and join date. Add video URLs for views, likes, comments, shares, saves, hashtags and music. No login. Billed to your own Apify account: ~$0.00025 per profile (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1028,7 +1028,7 @@
     },
     {
       "name": "google_trends_scraper",
-      "description": "Google Trends Scraper extracts search interest data from Google Trends by keyword, including interest over time, regional interest, and related search queries. Billed to your own Apify account: ~$0.0025 per keyword (Apify free-plan price, lower on paid plans).",
+      "description": "Google Trends Scraper extracts search interest data from Google Trends by keyword, including interest over time, regional interest, and related search queries. Billed to your own Apify account: ~$0.00199 per keyword (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1436,7 +1436,7 @@
     },
     {
       "name": "tiktok_comments_scraper",
-      "description": "Scrape public comments of TikTok videos: text, author, likes, reply count and date, with optional replies. No login. Give video URLs; get one row per comment. Billed to your own Apify account: ~$0.001 per comment (Apify free-plan price, lower on paid plans).",
+      "description": "Scrape public comments of TikTok videos: text, author, likes, reply count and date, with optional replies. No login. Give video URLs; get one row per comment. Billed to your own Apify account: ~$0.00015 per comment (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1511,7 +1511,7 @@
     },
     {
       "name": "linkedin_company_posts_scraper",
-      "description": "Scrape the recent posts on public LinkedIn company pages without login: post text, posted time, reactions, comments, media, external links and post URL. Company feed only, no people profiles or commenters. Billed to your own Apify account: ~$0.002 per post (Apify free-plan price, lower on paid plans).",
+      "description": "Scrape the recent posts on public LinkedIn company pages without login: post text, posted time, reactions, comments, media, external links and post URL. Company feed only, no people profiles or commenters. Billed to your own Apify account: ~$0.00045 per post (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
