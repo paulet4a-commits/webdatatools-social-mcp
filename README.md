@@ -42,7 +42,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 |---|---|---|---|
 | `youtube_shorts_scraper` | YouTube Shorts Scraper | $0.002 / short | [Actor](https://apify.com/webdatatools/youtube-shorts-scraper) |
 | `pinterest_pins_scraper` | Pinterest Pins Scraper | $0.0022 / pin | [Actor](https://apify.com/webdatatools/pinterest-pins-scraper) |
-| `youtube_transcript_scraper` | YouTube Transcript Scraper | $0.0025 / video | [Actor](https://apify.com/webdatatools/youtube-transcript-scraper) |
+| `youtube_transcript_scraper` | YouTube Transcript Scraper | $0.00095 / video | [Actor](https://apify.com/webdatatools/youtube-transcript-scraper) |
 | `google_search_scraper` | Google Search Results Scraper — SERP API | $0.005 / result | [Actor](https://apify.com/webdatatools/google-search-scraper) |
 | `youtube_comments_scraper` | YouTube Comments Scraper — Comments & Replies | $0.00019 / result | [Actor](https://apify.com/webdatatools/youtube-comments-scraper) |
 | `youtube_channel_videos` | YouTube Channel Latest Videos (RSS, no API key) | $0.0005 / result | [Actor](https://apify.com/webdatatools/youtube-channel-videos) |
@@ -57,7 +57,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `substack_scraper` | Substack Publication & Posts Scraper | $0.0005 / Post | [Actor](https://apify.com/webdatatools/substack-scraper) |
 | `google_play_reviews_scraper` | Google Play Reviews Scraper | $0.0001 / review | [Actor](https://apify.com/webdatatools/google-play-reviews-scraper) |
 | `app_store_reviews_scraper` | App Store Reviews Scraper | $0.0001 / review | [Actor](https://apify.com/webdatatools/app-store-reviews-scraper) |
-| `trustpilot_reviews_scraper` | Trustpilot Reviews Scraper (Ratings, Replies, No Login) | $0.001 / review | [Actor](https://apify.com/webdatatools/trustpilot-reviews-scraper) |
+| `trustpilot_reviews_scraper` | Trustpilot Reviews Scraper (Ratings, Replies, No Login) | $0.00024 / review | [Actor](https://apify.com/webdatatools/trustpilot-reviews-scraper) |
 | `google_trends_scraper` | Google Trends Scraper | $0.00199 / keyword | [Actor](https://apify.com/webdatatools/google-trends-scraper) |
 | `google_ads_transparency_scraper` | Google Ads Transparency Scraper | $0.001 / ad | [Actor](https://apify.com/webdatatools/google-ads-transparency-scraper) |
 | `keyword_suggestions_scraper` | Keyword Suggestions Scraper (Google, YouTube, Amazon, Bing) | $0.0005 / keyword | [Actor](https://apify.com/webdatatools/keyword-suggestions-scraper) |
@@ -69,7 +69,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `twitter_trends_scraper` | X (Twitter) Trends Scraper (Trends by Country & City) | $0.0003 / trend | [Actor](https://apify.com/webdatatools/twitter-trends-scraper) |
 | `linkedin_company_posts_scraper` | LinkedIn Company Posts Scraper (Public Company Feed) | $0.00045 / post | [Actor](https://apify.com/webdatatools/linkedin-company-posts-scraper) |
 | `twitch_scraper` | Twitch Scraper (Live Streams, Viewers, Followers) | $0.002 / row | [Actor](https://apify.com/webdatatools/twitch-scraper) |
-| `google_images_scraper` | Google Images Scraper (Image Search Results) | $0.002 / image | [Actor](https://apify.com/webdatatools/google-images-scraper) |
+| `google_images_scraper` | Google Images Scraper (Image Search Results) | $0.0001 / image | [Actor](https://apify.com/webdatatools/google-images-scraper) |
 | `tiktok_video_scraper` | TikTok Video Scraper (Views, Likes, Caption, Music) | $0.00025 / video | [Actor](https://apify.com/webdatatools/tiktok-video-scraper) |
 | `reddit_scraper` | Reddit Subreddit & Search Scraper (Posts, Scores) | $0.0014 / post | [Actor](https://apify.com/webdatatools/reddit-scraper) |
 | `youtube_playlist_scraper` | YouTube Playlist Scraper (Videos, Views, Durations) | $0.001 / video | [Actor](https://apify.com/webdatatools/youtube-playlist-scraper) |

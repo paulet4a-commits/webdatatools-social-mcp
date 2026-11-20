@@ -178,7 +178,7 @@
     },
     {
       "name": "youtube_transcript_scraper",
-      "description": "1 result = the full transcript of 1 video, $0.004/video (FREE). YouTube captions with timestamped segments, publish date, view count and a completeness check. Multiple languages and auto-generated captions. Billed to your own Apify account: ~$0.0025 per video (Apify free-plan price, lower on paid plans).",
+      "description": "1 result = the full transcript of 1 video, $0.004/video (FREE). YouTube captions with timestamped segments, publish date, view count and a completeness check. Multiple languages and auto-generated captions. Billed to your own Apify account: ~$0.00095 per video (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -952,7 +952,7 @@
     },
     {
       "name": "trustpilot_reviews_scraper",
-      "description": "Scrape Trustpilot reviews for any company: star rating, title, full text, language, dates, verification, reviewer country and the company’s reply, plus TrustScore and review count. Real browser, no login or cookies needed. Billed to your own Apify account: ~$0.001 per review (Apify free-plan price, lower on paid plans).",
+      "description": "Scrape Trustpilot reviews for any company: star rating, title, full text, language, dates, verification, reviewer country and the company’s reply, plus TrustScore and review count. Real browser, no login or cookies needed. Billed to your own Apify account: ~$0.00024 per review (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1588,7 +1588,7 @@
     },
     {
       "name": "google_images_scraper",
-      "description": "Google Images Scraper returns image search results for keywords: title, image URL, source page and domain. Uses the Apify GOOGLE_SERP proxy, no browser. Billed to your own Apify account: ~$0.002 per image (Apify free-plan price, lower on paid plans).",
+      "description": "Google Images Scraper returns image search results for keywords: title, image URL, source page and domain. Uses the Apify GOOGLE_SERP proxy, no browser. Billed to your own Apify account: ~$0.0001 per image (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
