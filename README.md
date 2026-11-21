@@ -40,7 +40,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 
 | Tool | What it does | Price (free plan) | Backing Actor |
 |---|---|---|---|
-| `youtube_shorts_scraper` | YouTube Shorts Scraper | $0.002 / short | [Actor](https://apify.com/webdatatools/youtube-shorts-scraper) |
+| `youtube_shorts_scraper` | YouTube Shorts Scraper | $0.0002 / short | [Actor](https://apify.com/webdatatools/youtube-shorts-scraper) |
 | `pinterest_pins_scraper` | Pinterest Pins Scraper | $0.0022 / pin | [Actor](https://apify.com/webdatatools/pinterest-pins-scraper) |
 | `youtube_transcript_scraper` | YouTube Transcript Scraper | $0.00095 / video | [Actor](https://apify.com/webdatatools/youtube-transcript-scraper) |
 | `google_search_scraper` | Google Search Results Scraper — SERP API | $0.005 / result | [Actor](https://apify.com/webdatatools/google-search-scraper) |

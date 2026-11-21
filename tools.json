@@ -3,7 +3,7 @@
     "name": "youtube_shorts_scraper",
     "actor": "webdatatools~youtube-shorts-scraper",
     "title": "YouTube Shorts Scraper",
-    "description": "YouTube Shorts Scraper collects Shorts from channels, #hashtag feeds and Shorts search: video ID, URL, title, view count, channel name and @handle, thumbnail, and with details the exact publish date, description and hashtags. No API key or quota. Billed to your own Apify account: ~$0.002 per short (Apify free-plan price, lower on paid plans).",
+    "description": "YouTube Shorts Scraper collects Shorts from channels, #hashtag feeds and Shorts search: video ID, URL, title, view count, channel name and @handle, thumbnail, and with details the exact publish date, description and hashtags. No API key or quota. Billed to your own Apify account: ~$0.0002 per short (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -73,7 +73,7 @@
       "searchQueries"
     ],
     "urlSourceFields": [],
-    "price": "$0.002 / short"
+    "price": "$0.0002 / short"
   },
   {
     "name": "pinterest_pins_scraper",

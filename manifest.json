@@ -66,7 +66,7 @@
   "tools": [
     {
       "name": "youtube_shorts_scraper",
-      "description": "YouTube Shorts Scraper collects Shorts from channels, #hashtag feeds and Shorts search: video ID, URL, title, view count, channel name and @handle, thumbnail, and with details the exact publish date, description and hashtags. No API key or quota. Billed to your own Apify account: ~$0.002 per short (Apify free-plan price, lower on paid plans).",
+      "description": "YouTube Shorts Scraper collects Shorts from channels, #hashtag feeds and Shorts search: video ID, URL, title, view count, channel name and @handle, thumbnail, and with details the exact publish date, description and hashtags. No API key or quota. Billed to your own Apify account: ~$0.0002 per short (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {
