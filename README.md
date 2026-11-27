@@ -43,7 +43,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `youtube_shorts_scraper` | YouTube Shorts Scraper | $0.0002 / short | [Actor](https://apify.com/webdatatools/youtube-shorts-scraper) |
 | `pinterest_pins_scraper` | Pinterest Pins Scraper | $0.0022 / pin | [Actor](https://apify.com/webdatatools/pinterest-pins-scraper) |
 | `youtube_transcript_scraper` | YouTube Transcript Scraper | $0.00095 / video | [Actor](https://apify.com/webdatatools/youtube-transcript-scraper) |
-| `google_search_scraper` | Google Search Results Scraper — SERP API | $0.005 / result | [Actor](https://apify.com/webdatatools/google-search-scraper) |
+| `google_search_scraper` | Google Search Results Scraper — SERP API | $0.0033 / result | [Actor](https://apify.com/webdatatools/google-search-scraper) |
 | `youtube_comments_scraper` | YouTube Comments Scraper — Comments & Replies | $0.00019 / result | [Actor](https://apify.com/webdatatools/youtube-comments-scraper) |
 | `youtube_channel_videos` | YouTube Channel Latest Videos (RSS, no API key) | $0.0005 / result | [Actor](https://apify.com/webdatatools/youtube-channel-videos) |
 | `youtube_channel_scraper` | YouTube Channel Scraper (videos, shorts, live) | $0.00019 / video | [Actor](https://apify.com/webdatatools/youtube-channel-scraper) |

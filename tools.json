@@ -196,7 +196,7 @@
     "name": "google_search_scraper",
     "actor": "webdatatools~google-search-scraper",
     "title": "Google Search Results Scraper — SERP API",
-    "description": "Google Search Results Scraper returns organic titles, real destination URLs and snippets through the Apify GOOGLE_SERP proxy. One row per accepted SERP page; failures go to diagnostics. Verified zero-result pages remain billable pages. Billed to your own Apify account: ~$0.005 per result (Apify free-plan price, lower on paid plans).",
+    "description": "Google Search Results Scraper returns organic titles, real destination URLs and snippets through the Apify GOOGLE_SERP proxy. One row per accepted SERP page; failures go to diagnostics. Verified zero-result pages remain billable pages. Billed to your own Apify account: ~$0.0033 per result (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -294,7 +294,7 @@
       "queries"
     ],
     "urlSourceFields": [],
-    "price": "$0.005 / result"
+    "price": "$0.0033 / result"
   },
   {
     "name": "youtube_comments_scraper",
