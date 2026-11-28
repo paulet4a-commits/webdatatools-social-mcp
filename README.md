@@ -66,7 +66,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `meetup_events_scraper` | Meetup Events Scraper (Search by Keyword & City) | $0.001 / event | [Actor](https://apify.com/webdatatools/meetup-events-scraper) |
 | `eventbrite_scraper` | Eventbrite Scraper (Events by Keyword & City) | $0.001 / event | [Actor](https://apify.com/webdatatools/eventbrite-scraper) |
 | `tiktok_comments_scraper` | TikTok Comments Scraper (Video Comments & Replies) | $0.00015 / comment | [Actor](https://apify.com/webdatatools/tiktok-comments-scraper) |
-| `twitter_trends_scraper` | X (Twitter) Trends Scraper (Trends by Country & City) | $0.0003 / trend | [Actor](https://apify.com/webdatatools/twitter-trends-scraper) |
+| `twitter_trends_scraper` | X (Twitter) Trends Scraper (Trends by Country & City) | $0.000175 / trend | [Actor](https://apify.com/webdatatools/twitter-trends-scraper) |
 | `linkedin_company_posts_scraper` | LinkedIn Company Posts Scraper (Public Company Feed) | $0.00045 / post | [Actor](https://apify.com/webdatatools/linkedin-company-posts-scraper) |
 | `twitch_scraper` | Twitch Scraper (Live Streams, Viewers, Followers) | $0.002 / row | [Actor](https://apify.com/webdatatools/twitch-scraper) |
 | `google_images_scraper` | Google Images Scraper (Image Search Results) | $0.0001 / image | [Actor](https://apify.com/webdatatools/google-images-scraper) |

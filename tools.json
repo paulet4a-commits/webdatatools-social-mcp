@@ -1598,7 +1598,7 @@
     "name": "twitter_trends_scraper",
     "actor": "webdatatools~twitter-trends-scraper",
     "title": "X (Twitter) Trends Scraper (Trends by Country & City)",
-    "description": "Scrape X (Twitter) trending topics by country or city from trends24.in: rank, trend name, search link and the hourly snapshot time for the last 24 hours. Billed to your own Apify account: ~$0.0003 per trend (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape X (Twitter) trending topics by country or city from trends24.in: rank, trend name, search link and the hourly snapshot time for the last 24 hours. Billed to your own Apify account: ~$0.000175 per trend (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1634,7 +1634,7 @@
       "locations"
     ],
     "urlSourceFields": [],
-    "price": "$0.0003 / trend"
+    "price": "$0.000175 / trend"
   },
   {
     "name": "linkedin_company_posts_scraper",
