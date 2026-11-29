@@ -41,7 +41,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | Tool | What it does | Price (free plan) | Backing Actor |
 |---|---|---|---|
 | `youtube_shorts_scraper` | YouTube Shorts Scraper | $0.0002 / short | [Actor](https://apify.com/webdatatools/youtube-shorts-scraper) |
-| `pinterest_pins_scraper` | Pinterest Pins Scraper | $0.0022 / pin | [Actor](https://apify.com/webdatatools/pinterest-pins-scraper) |
+| `pinterest_pins_scraper` | Pinterest Pins Scraper | $0.0013 / pin | [Actor](https://apify.com/webdatatools/pinterest-pins-scraper) |
 | `youtube_transcript_scraper` | YouTube Transcript Scraper | $0.00095 / video | [Actor](https://apify.com/webdatatools/youtube-transcript-scraper) |
 | `google_search_scraper` | Google Search Results Scraper — SERP API | $0.0033 / result | [Actor](https://apify.com/webdatatools/google-search-scraper) |
 | `youtube_comments_scraper` | YouTube Comments Scraper — Comments & Replies | $0.00019 / result | [Actor](https://apify.com/webdatatools/youtube-comments-scraper) |
@@ -51,18 +51,18 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `youtube_video_details` | YouTube Video Details Scraper (views, likes, description, tags) | $0.00095 / video | [Actor](https://apify.com/webdatatools/youtube-video-details) |
 | `podcast_lookup` | Apple Podcasts Lookup & Episodes Scraper | $0.001 / episode | [Actor](https://apify.com/webdatatools/podcast-lookup) |
 | `bluesky_scraper` | Bluesky Post, Search & Profile Scraper | $0.0005 / post | [Actor](https://apify.com/webdatatools/bluesky-scraper) |
-| `x_tweet_scraper` | X Tweet Scraper (Twitter Posts by URL, No Login) | $0.00012 / tweet | [Actor](https://apify.com/webdatatools/x-tweet-scraper) |
+| `x_tweet_scraper` | X Tweet Scraper (Twitter Posts by URL, No Login) | $0.000105 / tweet | [Actor](https://apify.com/webdatatools/x-tweet-scraper) |
 | `tiktok_profile_scraper` | TikTok Profile Scraper (Followers, Likes, Bio, Video Stats) | $0.00025 / profile | [Actor](https://apify.com/webdatatools/tiktok-profile-scraper) |
-| `telegram_channel_scraper` | Telegram Channel Posts Scraper | $0.0005 / Post | [Actor](https://apify.com/webdatatools/telegram-channel-scraper) |
+| `telegram_channel_scraper` | Telegram Channel Posts Scraper | $0.00039 / Post | [Actor](https://apify.com/webdatatools/telegram-channel-scraper) |
 | `substack_scraper` | Substack Publication & Posts Scraper | $0.0005 / Post | [Actor](https://apify.com/webdatatools/substack-scraper) |
-| `google_play_reviews_scraper` | Google Play Reviews Scraper | $0.0001 / review | [Actor](https://apify.com/webdatatools/google-play-reviews-scraper) |
+| `google_play_reviews_scraper` | Google Play Reviews Scraper | $0.00007 / review | [Actor](https://apify.com/webdatatools/google-play-reviews-scraper) |
 | `app_store_reviews_scraper` | App Store Reviews Scraper | $0.0001 / review | [Actor](https://apify.com/webdatatools/app-store-reviews-scraper) |
 | `trustpilot_reviews_scraper` | Trustpilot Reviews Scraper (Ratings, Replies, No Login) | $0.00024 / review | [Actor](https://apify.com/webdatatools/trustpilot-reviews-scraper) |
 | `google_trends_scraper` | Google Trends Scraper | $0.00199 / keyword | [Actor](https://apify.com/webdatatools/google-trends-scraper) |
-| `google_ads_transparency_scraper` | Google Ads Transparency Scraper | $0.001 / ad | [Actor](https://apify.com/webdatatools/google-ads-transparency-scraper) |
+| `google_ads_transparency_scraper` | Google Ads Transparency Scraper | $0.0004 / ad | [Actor](https://apify.com/webdatatools/google-ads-transparency-scraper) |
 | `keyword_suggestions_scraper` | Keyword Suggestions Scraper (Google, YouTube, Amazon, Bing) | $0.0005 / keyword | [Actor](https://apify.com/webdatatools/keyword-suggestions-scraper) |
 | `bilibili_scraper` | Bilibili Scraper (Videos, Search, Popular) | $0.003 / video | [Actor](https://apify.com/webdatatools/bilibili-scraper) |
-| `mastodon_scraper` | Mastodon Scraper (Hashtags, Accounts, Trending) | $0.0005 / post | [Actor](https://apify.com/webdatatools/mastodon-scraper) |
+| `mastodon_scraper` | Mastodon Scraper (Hashtags, Accounts, Trending) | $0.00027 / post | [Actor](https://apify.com/webdatatools/mastodon-scraper) |
 | `meetup_events_scraper` | Meetup Events Scraper (Search by Keyword & City) | $0.001 / event | [Actor](https://apify.com/webdatatools/meetup-events-scraper) |
 | `eventbrite_scraper` | Eventbrite Scraper (Events by Keyword & City) | $0.001 / event | [Actor](https://apify.com/webdatatools/eventbrite-scraper) |
 | `tiktok_comments_scraper` | TikTok Comments Scraper (Video Comments & Replies) | $0.00015 / comment | [Actor](https://apify.com/webdatatools/tiktok-comments-scraper) |
@@ -73,7 +73,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `tiktok_video_scraper` | TikTok Video Scraper (Views, Likes, Caption, Music) | $0.00025 / video | [Actor](https://apify.com/webdatatools/tiktok-video-scraper) |
 | `reddit_scraper` | Reddit Subreddit & Search Scraper (Posts, Scores) | $0.0014 / post | [Actor](https://apify.com/webdatatools/reddit-scraper) |
 | `youtube_playlist_scraper` | YouTube Playlist Scraper (Videos, Views, Durations) | $0.001 / video | [Actor](https://apify.com/webdatatools/youtube-playlist-scraper) |
-| `spotify_playlist_scraper` | Spotify Playlist Scraper (Tracks, Artists, Previews) | $0.001 / track | [Actor](https://apify.com/webdatatools/spotify-playlist-scraper) |
+| `spotify_playlist_scraper` | Spotify Playlist Scraper (Tracks, Artists, Previews) | $0.0004 / track | [Actor](https://apify.com/webdatatools/spotify-playlist-scraper) |
 
 ## More WebDataTools MCP servers
 

@@ -79,7 +79,7 @@
     "name": "pinterest_pins_scraper",
     "actor": "webdatatools~pinterest-pins-scraper",
     "title": "Pinterest Pins Scraper",
-    "description": "Pinterest Pins Scraper extracts the latest pins from public Pinterest profiles and boards. Get up to 25 recent pins per profile or board from Pinterest's public RSS feeds, no login required. Billed to your own Apify account: ~$0.0022 per pin (Apify free-plan price, lower on paid plans).",
+    "description": "Pinterest Pins Scraper extracts the latest pins from public Pinterest profiles and boards. Get up to 25 recent pins per profile or board from Pinterest's public RSS feeds, no login required. Billed to your own Apify account: ~$0.0013 per pin (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -126,7 +126,7 @@
       "boards"
     ],
     "urlSourceFields": [],
-    "price": "$0.0022 / pin"
+    "price": "$0.0013 / pin"
   },
   {
     "name": "youtube_transcript_scraper",
@@ -718,7 +718,7 @@
     "name": "x_tweet_scraper",
     "actor": "webdatatools~x-tweet-scraper",
     "title": "X Tweet Scraper (Twitter Posts by URL, No Login)",
-    "description": "Get full details of X (Twitter) posts from their URLs or ids: text, date, likes, replies, author, verification, hashtags, mentions, links, photos, videos (MP4), link cards, quotes and replies. No login, cookies or API key. Billed to your own Apify account: ~$0.00012 per tweet (Apify free-plan price, lower on paid plans).",
+    "description": "Get full details of X (Twitter) posts from their URLs or ids: text, date, likes, replies, author, verification, hashtags, mentions, links, photos, videos (MP4), link cards, quotes and replies. No login, cookies or API key. Billed to your own Apify account: ~$0.000105 per tweet (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -745,7 +745,7 @@
       "tweets"
     ],
     "urlSourceFields": [],
-    "price": "$0.00012 / tweet"
+    "price": "$0.000105 / tweet"
   },
   {
     "name": "tiktok_profile_scraper",
@@ -797,7 +797,7 @@
     "name": "telegram_channel_scraper",
     "actor": "webdatatools~telegram-channel-scraper",
     "title": "Telegram Channel Posts Scraper",
-    "description": "Scrapes public Telegram channels via the t.me/s/ web preview — post text, view counts, media flags, forwards, replies and links, one row per post, no API key or login required. Billed to your own Apify account: ~$0.0005 per Post (Apify free-plan price, lower on paid plans).",
+    "description": "Scrapes public Telegram channels via the t.me/s/ web preview — post text, view counts, media flags, forwards, replies and links, one row per post, no API key or login required. Billed to your own Apify account: ~$0.00039 per Post (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -836,7 +836,7 @@
       "channels"
     ],
     "urlSourceFields": [],
-    "price": "$0.0005 / Post"
+    "price": "$0.00039 / Post"
   },
   {
     "name": "substack_scraper",
@@ -887,7 +887,7 @@
     "name": "google_play_reviews_scraper",
     "actor": "webdatatools~google-play-reviews-scraper",
     "title": "Google Play Reviews Scraper",
-    "description": "Extract reviews, ratings, replies, and app versions from Google Play Store apps by package ID or URL. Billed to your own Apify account: ~$0.0001 per review (Apify free-plan price, lower on paid plans).",
+    "description": "Extract reviews, ratings, replies, and app versions from Google Play Store apps by package ID or URL. Billed to your own Apify account: ~$0.00007 per review (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -956,7 +956,7 @@
       "ratings"
     ],
     "urlSourceFields": [],
-    "price": "$0.0001 / review"
+    "price": "$0.00007 / review"
   },
   {
     "name": "app_store_reviews_scraper",
@@ -1163,7 +1163,7 @@
     "name": "google_ads_transparency_scraper",
     "actor": "webdatatools~google-ads-transparency-scraper",
     "title": "Google Ads Transparency Scraper",
-    "description": "Google Ads Transparency Scraper extracts ad creatives from Google's Ad Transparency Center. Search by advertiser domain, advertiser ID, or name, filter by region and date range, and retrieve creative details including text, images, video previews, and show/hide dates. Billed to your own Apify account: ~$0.001 per ad (Apify free-plan price, lower on paid plans).",
+    "description": "Google Ads Transparency Scraper extracts ad creatives from Google's Ad Transparency Center. Search by advertiser domain, advertiser ID, or name, filter by region and date range, and retrieve creative details including text, images, video previews, and show/hide dates. Billed to your own Apify account: ~$0.0004 per ad (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1234,7 +1234,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.001 / ad"
+    "price": "$0.0004 / ad"
   },
   {
     "name": "keyword_suggestions_scraper",
@@ -1376,7 +1376,7 @@
     "name": "mastodon_scraper",
     "actor": "webdatatools~mastodon-scraper",
     "title": "Mastodon Scraper (Hashtags, Accounts, Trending)",
-    "description": "Scrape public Mastodon posts by hashtag, account or trending list on any instance: text, author, favourites, boosts, replies, hashtags, media, links. No login or API key. Billed to your own Apify account: ~$0.0005 per post (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape public Mastodon posts by hashtag, account or trending list on any instance: text, author, favourites, boosts, replies, hashtags, media, links. No login or API key. Billed to your own Apify account: ~$0.00027 per post (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1438,7 +1438,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.0005 / post"
+    "price": "$0.00027 / post"
   },
   {
     "name": "meetup_events_scraper",
@@ -1929,7 +1929,7 @@
     "name": "spotify_playlist_scraper",
     "actor": "webdatatools~spotify-playlist-scraper",
     "title": "Spotify Playlist Scraper (Tracks, Artists, Previews)",
-    "description": "Scrape Spotify playlists, albums and artist top tracks: track name, artists, duration, Spotify URI, preview link and cover, from the public Spotify embed pages. Billed to your own Apify account: ~$0.001 per track (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Spotify playlists, albums and artist top tracks: track name, artists, duration, Spotify URI, preview link and cover, from the public Spotify embed pages. Billed to your own Apify account: ~$0.0004 per track (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1958,6 +1958,6 @@
       "links"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / track"
+    "price": "$0.0004 / track"
   }
 ]
