@@ -63,7 +63,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `keyword_suggestions_scraper` | Keyword Suggestions Scraper (Google, YouTube, Amazon, Bing) | $0.0005 / keyword | [Actor](https://apify.com/webdatatools/keyword-suggestions-scraper) |
 | `bilibili_scraper` | Bilibili Scraper (Videos, Search, Popular) | $0.003 / video | [Actor](https://apify.com/webdatatools/bilibili-scraper) |
 | `mastodon_scraper` | Mastodon Scraper (Hashtags, Accounts, Trending) | $0.00027 / post | [Actor](https://apify.com/webdatatools/mastodon-scraper) |
-| `meetup_events_scraper` | Meetup Events Scraper (Search by Keyword & City) | $0.001 / event | [Actor](https://apify.com/webdatatools/meetup-events-scraper) |
+| `meetup_events_scraper` | Meetup Events Scraper (Search by Keyword & City) | $0.00044 / event | [Actor](https://apify.com/webdatatools/meetup-events-scraper) |
 | `eventbrite_scraper` | Eventbrite Scraper (Events by Keyword & City) | $0.001 / event | [Actor](https://apify.com/webdatatools/eventbrite-scraper) |
 | `tiktok_comments_scraper` | TikTok Comments Scraper (Video Comments & Replies) | $0.00015 / comment | [Actor](https://apify.com/webdatatools/tiktok-comments-scraper) |
 | `twitter_trends_scraper` | X (Twitter) Trends Scraper (Trends by Country & City) | $0.000175 / trend | [Actor](https://apify.com/webdatatools/twitter-trends-scraper) |

@@ -1444,7 +1444,7 @@
     "name": "meetup_events_scraper",
     "actor": "webdatatools~meetup-events-scraper",
     "title": "Meetup Events Scraper (Search by Keyword & City)",
-    "description": "Scrape upcoming Meetup.com events by keyword and city: date, in-person/online type, RSVPs, fee, venue address and coordinates, group and its rating. All pages, no login. Billed to your own Apify account: ~$0.001 per event (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape upcoming Meetup.com events by keyword and city: date, in-person/online type, RSVPs, fee, venue address and coordinates, group and its rating. All pages, no login. Billed to your own Apify account: ~$0.00044 per event (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1501,7 +1501,7 @@
       "searchUrls"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / event"
+    "price": "$0.00044 / event"
   },
   {
     "name": "eventbrite_scraper",
